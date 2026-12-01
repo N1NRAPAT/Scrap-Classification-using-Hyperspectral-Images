@@ -1,0 +1,7 @@
+services:
+  hsi:
+    build: .
+    volumes:
+      - ./data:/app/data
+      - ./test:/app/test
+      - ./out:/app/out

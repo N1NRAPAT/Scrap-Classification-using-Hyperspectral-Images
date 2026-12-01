@@ -1,0 +1,6 @@
+numpy
+scipy
+scikit-learn<1.11
+spectral
+joblib
+pillow
